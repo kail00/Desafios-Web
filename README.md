@@ -13,3 +13,5 @@ Criar versões web dos desafios desenvolvidos durante meus estudos, utilizando:
 ## Sobre
 
 Este projeto faz parte da minha evolução em programação, unindo lógica de programação, desenvolvimento web e Git/GitHub.
+
+Cada desafio será desenvolvido inicialmente em C e depois transformado em uma versão interativa para navegador.
